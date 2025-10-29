@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Database
+db.sqlite3
+
+# Django stuff:
+static/
+media/
+
+# Local settings
+*.env
+settings_local.py
+
+# Log files
+*.log
+
+# Build artifacts
+*.egg-info/
+dist/
+.egg/
+
+# IDEs and editors
+.vscode/
+.idea/
+.project
+.settings/
